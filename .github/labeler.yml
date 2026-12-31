@@ -1,0 +1,20 @@
+# 브랜치 접두어에 따라 PR에 붙일 label을 정한다.
+# label 이름은 저장소의 label과 글자 단위로 같아야 한다.
+
+'✨ feature':
+  - head-branch: ['^feat/']
+
+'🛠️ fix':
+  - head-branch: ['^fix/']
+
+'♻️ refactor':
+  - head-branch: ['^refactor/']
+
+'✅ test':
+  - head-branch: ['^test/']
+
+'📝 docs':
+  - head-branch: ['^docs/']
+
+'🫧 chore':
+  - head-branch: ['^chore/']
